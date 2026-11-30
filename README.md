@@ -95,8 +95,6 @@ endmodule
 
 State transition (en = 1, rst = 0 unless noted)
 
-<img width="406" height="205" alt="image" src="https://github.com/user-attachments/assets/f67141a6-9926-4baa-b4fc-af002e8f4824" />
-
 ## Simulation Procedure
 
 STEP 1 – Open Terminal
