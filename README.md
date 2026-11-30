@@ -36,8 +36,6 @@ module up_counter (
     end
 endmodule
 ```
-
-
 ## Testbench Program
 ```
 // gedit tb7.v
@@ -92,9 +90,7 @@ module tb7;
         #20 $finish;
     end
 endmodule
-```<img width="1920" height="1030" alt="Screenshot 2026-11-30 113308" src="https://github.com/user-attachments/assets/3a035115-d070-4ca4-bfda-0778f49a911a" />
-
-
+```
 ## Operation / Truth Table
 
 State transition (en = 1, rst = 0 unless noted)
@@ -156,9 +152,7 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
-<img width="1920" height="1030" alt="Screenshot 2026-11-30 113308" src="https://github.com/user-attachments/assets/87fb5a39-c22b-44b4-b788-f8b68925b163" />
-
-
+<img width="1600" height="858" alt="WhatsApp Image 2026-11-30 at 9 32 34 PM" src="https://github.com/user-attachments/assets/23c4983d-4c93-4383-993d-f8d29d251f29" />
 
 ## Viva-Voce Questions
 
